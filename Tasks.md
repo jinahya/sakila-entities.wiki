@@ -1,4 +1,4 @@
-## Make accessors/mutators copies value.
+## Make accessors/mutators to copy value.
 
 ### Address
 * getLocation()[B

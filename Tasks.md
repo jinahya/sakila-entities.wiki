@@ -7,3 +7,7 @@
 ### BaseEntity
 * getLastUpdate()Ljava.util.Date;
 * setLastUpdate(Ljava.util.Date;)V
+
+### FilmActor/FilmCategory
+* getLastUpdate()Ljava.util.Date;
+* setLastUpdate(Ljava.util.Date;)V

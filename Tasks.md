@@ -33,5 +33,5 @@ void setLastUpdate(final Date lastUpdate) {
 }
 ```
 ### FilmActor/FilmCategory
-* getLastUpdate()Ljava.util.Date;
-* setLastUpdate(Ljava.util.Date;)V
+#### getLastUpdate()Ljava.util.Date;
+#### setLastUpdate(Ljava.util.Date;)V
